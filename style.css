@@ -183,11 +183,12 @@ svg.fill { fill: currentColor; stroke: none; }
   border-top: 2px solid var(--rule-strong);
   border-bottom: 1px solid var(--rule);
 }
-.entry { padding: 20px 24px 22px 0; }
+.entry { display: flex; flex-direction: column; padding: 20px 24px 22px 0; }
 .entry + .entry { padding-left: 24px; border-left: 1px solid var(--rule); }
 .entry dt { color: var(--accent); font-size: 44px; font-weight: 750; line-height: 1; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
-.entry dd { margin: 10px 0 0; color: var(--ink); font-size: 15.5px; line-height: 1.4; }
-.entry .src { display: block; margin-top: 6px; color: var(--muted); font: 13px var(--mono); }
+.entry dd { display: flex; flex: 1; flex-direction: column; margin: 10px 0 0; color: var(--ink); font-size: 15.5px; line-height: 1.4; }
+/* Pinned to the bottom so the sources line up across entries of different lengths. */
+.entry .src { margin-top: auto; padding-top: 6px; color: var(--muted); font: 13px var(--mono); }
 
 /* Sections */
 
@@ -206,12 +207,19 @@ svg.fill { fill: currentColor; stroke: none; }
 
 .projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; }
 .project { border-top: 2px solid var(--rule-strong); padding-top: 18px; }
-.project-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; }
+.project-head { display: flex; flex-wrap: wrap; align-content: start; align-items: baseline; gap: 6px 14px; }
 .project h3 { margin: 0; color: var(--ink); font-size: 30px; font-weight: 750; letter-spacing: -0.03em; line-height: 1.15; }
-.status { color: var(--muted); font: 13px var(--mono); }
+.status { flex-basis: 100%; color: var(--muted); font: 13px var(--mono); }
+.status span { white-space: nowrap; }
 .code-links { display: flex; flex-basis: 100%; gap: 18px; margin-top: 2px; }
 .code-link { font-size: 15px; }
 .tagline { margin: 6px 0 16px; color: var(--ink); font-size: 17px; font-weight: 550; line-height: 1.4; }
+
+/* Side by side, the cards share row tracks so the taglines and first rows line up. */
+@media (min-width: 901px) {
+  .projects { row-gap: 0; }
+  .project { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 0; }
+}
 
 .spec { margin: 0; }
 .spec > div { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 4px 16px; padding: 12px 0; border-top: 1px solid var(--rule); }

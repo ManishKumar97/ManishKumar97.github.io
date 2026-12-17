@@ -12,7 +12,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://manishkumar97.github.io/">
 <meta property="og:title" content="Manish Kumar Mathukumilli · Backend and Infrastructure engineer">
-<meta property="og:description" content="5+ years at AWS, Juniper Networks and Oracle. Built Scrimmage, an open-source fault injection and test runner for AI agents, and dealer, a tenant-aware scheduler for vLLM.">
+<meta property="og:description" content="5+ years at AWS, Juniper Networks and Oracle. Creator of Scrimmage, an open-source fault injection testing tool for AI agents, on PyPI. Designing dealer, a tenant-aware scheduler for vLLM.">
 <meta property="og:url" content="https://manishkumar97.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://manishkumar97.github.io/assets/og.png">
@@ -21,7 +21,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/fonts.css">
-<link rel="stylesheet" href="style.css?v=20261125">
+<link rel="stylesheet" href="style.css?v=20261216">
 <script type="module" src="main.js"></script>
 <!-- Private view counter (GoatCounter). Nothing shows on the page; counts appear at manishkumar97.goatcounter.com. -->
 <script data-goatcounter="https://manishkumar97.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -50,12 +50,10 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
         <span>Email me</span>
       </a>
-      <!-- Resume button: restore when the new assets/resume.pdf is added.
       <a class="btn btn-small" href="assets/resume.pdf" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
         <span>Resume</span>
       </a>
-      -->
     </div>
   </div>
 </header>
@@ -67,22 +65,22 @@
     <span class="claim">Backend and Infrastructure engineer.</span>
   </h1>
   <p class="lede">5+ years building production infrastructure at AWS, Juniper Networks and Oracle, from deployment platforms used by 100+ teams to patent-pending distributed storage.</p>
-  <p class="lede built">Built <a href="#proj-scrimmage">Scrimmage</a>, an open-source fault injection and test runner for AI agents.</p>
-  <p class="lede built">Built <a href="#proj-dealer">dealer</a>, a tenant-aware scheduler for vLLM.</p>
+  <p class="lede built">Built <a href="#proj-scrimmage">Scrimmage</a>, an open-source fault injection testing tool for AI agents, released on PyPI.</p>
+  <p class="lede built">Designing <a href="#proj-dealer">dealer</a>, a tenant-aware scheduler for vLLM.</p>
   <p class="focus"><span>Focus</span><b>Backend</b><i>·</i><b>Infrastructure</b><i>·</i><b>LLM inference</b><i>·</i><b>AI agent reliability</b><i>·</i><b>Distributed systems</b></p>
 
   <dl class="ledger" aria-label="Highlights">
     <div class="entry">
       <dt>60%</dt>
-      <dd>lower incident MTTR after building per-API dashboards across all regions<span class="src">AWS · Apollo</span></dd>
+      <dd>lower incident MTTR after building per-API dashboards across all regions<span class="src">AWS</span></dd>
     </div>
     <div class="entry">
       <dt>10K+</dt>
-      <dd>services migrated onto managed infrastructure as code<span class="src">AWS · Apollo</span></dd>
+      <dd>services migrated onto managed infrastructure as code<span class="src">AWS</span></dd>
     </div>
     <div class="entry">
       <dt>90%</dt>
-      <dd>less disk for versioned network topology<span class="src">Juniper · patent pending</span></dd>
+      <dd>less disk space for versioned network topology<span class="src">Juniper · patent pending</span></dd>
     </div>
   </dl>
 </section>
@@ -102,10 +100,9 @@
           <li>Designed and built a TypeScript infrastructure-as-code library and a Java backend that <b>100+ teams</b> use to provision and version environments in AWS CDK and CloudFormation.</li>
           <li>Led the org-wide migration of <b>10K+ services</b> onto Apollo-managed infrastructure as code, replacing manual configuration.</li>
           <li>Extended Apollo to deploy to Kubernetes on Amazon EKS alongside EC2 and bare-metal fleets in the same pipelines.</li>
-          <li>Built real-time dashboards that track per-API performance across all regions and services with CloudWatch, Redis and DynamoDB, cutting incident MTTR by <b>60%</b> through faster detection and triage.</li>
-          <li>Owned production reliability of Apollo's Java and Spring services through on-call rotations, driving incident resolution.</li>
+          <li>Owned production on-call for Apollo's Python deployment services and built real-time observability dashboards across all regions, tracking per-API performance with CloudWatch, Redis and DynamoDB, cutting incident MTTR by <b>60%</b>.</li>
         </ul>
-        <p class="stack">TypeScript · AWS CDK · Java · Spring Boot · Kubernetes · CloudWatch · DynamoDB</p>
+        <p class="stack">TypeScript · AWS CDK · Java · Python · Kubernetes · CloudWatch · DynamoDB</p>
       </div>
     </li>
     <li class="job">
@@ -147,8 +144,9 @@
         <h3>Oracle <span class="role">Software Engineer II</span></h3>
         <p class="one">Primavera P6 cloud and the Hybrid Data Pipeline.</p>
         <ul>
-          <li>Redesigned SQL query batching for global change operations, a <b>30x</b> speedup from <b>30 minutes to 1</b> on large enterprise datasets.</li>
-          <li>Cut login time by <b>60%</b> with startup filters that load only the user's state, and made hierarchical deletes <b>90%</b> faster with an optimized cascade delete in C#.</li>
+          <li>Redesigned SQL query batching for global change operations on large enterprise datasets, cutting run time from <b>30 minutes to 1</b>, resulting in a <b>30x</b> speedup.</li>
+          <li>Cut login time by <b>60%</b> with startup filters that replaced full dataset loads with targeted retrieval of user state.</li>
+          <li>Made deletes of hierarchical project objects <b>90%</b> faster with an optimized cascade delete in C#.</li>
           <li>Containerized Hybrid Data Pipeline with Docker, cutting install time by <b>90%</b>.</li>
           <li>Added ZooKeeper-based failover detection for high availability across nodes.</li>
         </ul>
@@ -174,27 +172,27 @@
     <article class="project" id="proj-scrimmage">
       <header class="project-head">
         <h3>Scrimmage</h3>
-        <span class="status"><b>AI agent reliability</b> · Open source, Apache-2.0</span>
-        <span class="code-links"><a class="code-link" href="https://github.com/ManishKumar97/scrimmage">GitHub ↗</a><a class="code-link" href="https://manishkumar97.github.io/scrimmage">Website ↗</a></span>
+        <span class="status"><b>AI agent reliability</b> · <span>Open source, Apache-2.0</span> · <span>v0.1.0 on PyPI</span></span>
+        <span class="code-links"><a class="code-link" href="https://github.com/ManishKumar97/scrimmage">GitHub ↗</a><a class="code-link" href="https://manishkumar97.github.io/scrimmage">Docs ↗</a><a class="code-link" href="https://manishkumar97.github.io/scrimmage/real-runs/">Real runs ↗</a><a class="code-link" href="https://pypi.org/project/scrimmage/">PyPI ↗</a></span>
       </header>
-      <p class="tagline">Open-source Python package for fault injection and testing of AI agents.</p>
+      <p class="tagline">Open-source fault injection testing for AI agents. Injects real-world failures into an agent's calls with no changes to the agent's code.</p>
       <dl class="spec">
-        <div><dt>Problem</dt><dd>AI agents fail silently. A tool or model call fails, the agent answers anyway, and nothing throws.</dd></div>
-        <div><dt>Built</dt><dd>A proxy that injects timeouts, rate limits and corrupted results into model and MCP calls. A runner that replays the agent under each fault and grades the run against a multi-run baseline. A CI gate that fails on regressions.</dd></div>
-        <div><dt>Decision</dt><dd>Faults are injected at a proxy between the agent and its model and tools, not inside the agent's code. The agent under test runs unmodified, so the same scenarios work on any framework.</dd></div>
-        <!-- Add when measured: <div><dt>Result</dt><dd>...</dd></div> -->
-        <div><dt>Stack</dt><dd class="stack">Python · OpenTelemetry · MCP · Kafka</dd></div>
+        <div><dt>Problem</dt><dd>AI agents fail silently. A lookup times out, the agent acts on data it never read, answers as if nothing happened, and no benchmark score moves.</dd></div>
+        <div><dt>Built</dt><dd>An in-process Python SDK that injects API timeouts, rate limits, corrupted responses and context overflow into tool, model, web, MCP and subprocess calls. A test runner designed around agent nondeterminism, running each scenario several times in isolated processes with protected write calls and a hard cost cap, and grading fixes on pass-rate confidence intervals rather than single runs.</dd></div>
+        <div><dt>Decision</dt><dd>Faults are injected inside the agent's process, below the provider SDK, not at a network proxy. The agent runs unmodified, the SDK's own retries fire as they would in production, and a write the agent is about to make can be stopped before it happens, which a proxy cannot see.</dd></div>
+        <div><dt>Result</dt><dd>Found <a href="https://github.com/langchain-ai/deepagents">LangChain's Deep Agents</a> overwriting a user's file after a failed read in all 5 runs (<a href="https://manishkumar97.github.io/scrimmage/real-runs/deep-agents/">results</a>). Showed that OpenAI's reference customer service agent on GPT-5.2 cancelled or changed bookings with no successful lookup in all 30 faulted runs and reported success to the customer in 28 (<a href="https://manishkumar97.github.io/scrimmage/real-runs/cs-demo/">results</a>). Confirmed the detector against hand counts on <a href="https://manishkumar97.github.io/scrimmage/real-runs/tau-bench/">τ²-bench runs</a> of GPT-5.2, GPT-6.2 and Claude Opus 5.5.</dd></div>
+        <div><dt>Stack</dt><dd class="stack">Python · LangChain · MCP · OpenAI Agents SDK · Kubernetes (CI)</dd></div>
       </dl>
     </article>
     <article class="project" id="proj-dealer">
       <header class="project-head">
         <h3>dealer</h3>
-        <span class="status"><b>LLM inference</b></span>
+        <span class="status"><b>LLM inference</b> · In design</span>
       </header>
       <p class="tagline">Noisy-neighbor latency isolation for multi-tenant LLM inference.</p>
       <dl class="spec">
         <div><dt>Problem</dt><dd>Under vLLM's default continuous batching, one tenant's long prefills delay every other tenant's decodes. Nothing bounds that delay per tenant.</dd></div>
-        <div><dt>Built</dt><dd>An open-loop load generator with per-token timing that measures the interference per tenant. A scheduler in vLLM's engine loop that picks by tenant instead of arrival order, with per-tenant KV cache accounting.</dd></div>
+        <div><dt>Design</dt><dd>A scheduler inside vLLM's engine loop that picks by tenant instead of arrival order, with per-tenant KV cache accounting, so one tenant's long prompts cannot inflate others' p99 latency on a shared GPU. An open-loop load generator with per-token timing measures the interference against vLLM's default continuous batching.</dd></div>
         <div><dt>Decision</dt><dd>The scheduler lives in the engine loop, not in a gateway. A rate limiter in front of vLLM counts requests. It cannot see whether a step is prefill or decode, so it cannot bound inter-token latency.</dd></div>
         <!-- Add when measured: <div><dt>Result</dt><dd>...</dd></div> -->
         <div><dt>Stack</dt><dd class="stack">Python · vLLM · Docker</dd></div>
@@ -207,7 +205,7 @@
   <h2>Skills</h2>
   <dl class="skills">
     <div><dt>Languages</dt><dd><span>Java</span><i>, </i><span>Python</span><i>, </i><span>TypeScript</span><i>, </i><span>C++</span><i>, </i><span>C#</span><i>, </i><span>SQL</span></dd></div>
-    <div><dt>Backend and APIs</dt><dd><span>Spring Boot</span><i>, </i><span>FastAPI</span><i>, </i><span>REST</span><i>, </i><span>GraphQL</span><i>, </i><span>React</span><i>, </i><span>JUnit</span><i>, </i><span>pytest</span></dd></div>
+    <div><dt>Backend and APIs</dt><dd><span>Spring Boot</span><i>, </i><span>FastAPI</span><i>, </i><span>REST</span><i>, </i><span>GraphQL</span><i>, </i><span>React</span></dd></div>
     <div><dt>AI and LLM</dt><dd><span>vLLM</span><i>, </i><span>PyTorch</span><i>, </i><span>MCP</span><i>, </i><span>LangGraph</span><i>, </i><span>LangChain</span><i>, </i><span>Anthropic and OpenAI SDKs</span><i>, </i><span>OpenTelemetry (GenAI traces)</span></dd></div>
     <div><dt>Cloud and infrastructure</dt><dd><span class="wrap-ok">AWS (CDK, CloudFormation, EKS, ECS, EC2, Lambda, API Gateway, S3, SQS, SNS, CloudWatch)</span><i>, </i><span>Kubernetes</span><i>, </i><span>Docker</span><i>, </i><span>Terraform</span><i>, </i><span>Prometheus</span><i>, </i><span>Grafana</span></dd></div>
     <div><dt>Data and streaming</dt><dd><span>Kafka</span><i>, </i><span>PostgreSQL</span><i>, </i><span>MySQL</span><i>, </i><span>Redis</span><i>, </i><span>MongoDB</span><i>, </i><span>DynamoDB</span><i>, </i><span>Elasticsearch</span></dd></div>
@@ -219,7 +217,7 @@
 <footer class="wrap footer">
   <nav class="footer-links" aria-label="Contact">
     <a href="mailto:manishkumarmmk97@gmail.com">manishkumarmmk97@gmail.com</a>
-    <!-- <a href="assets/resume.pdf">Resume (PDF)</a> -->
+    <a href="assets/resume.pdf">Resume (PDF)</a>
     <a href="https://github.com/ManishKumar97">GitHub</a>
     <a href="https://www.linkedin.com/in/manish-kumar-mathukumilli">LinkedIn</a>
     <a href="https://x.com/manishkumar_mmk">X</a>
